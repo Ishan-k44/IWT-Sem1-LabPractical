@@ -1,0 +1,27 @@
+PRACTICAL 4
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Ishanpreet Kaur
+Roll No.    : 2610990653
+Email       : ishanpreet0653.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Aman Thakur, Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Course Information Webpage Using Lists and Tables
+
+Aim / Objective:
+  Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Learning Outcomes:
+  1. Create ordered, unordered and nested lists to present a course syllabus.
+  2. Build a table with caption, thead, tbody, rowspan and colspan, and link two pages with navigation links.
+
+Technologies / Tags / Concepts Used:
+  Ordered lists (ol), Unordered lists (ul), Nested lists, Tables (table, tr, th, td, caption, rowspan, colspan), Hyperlinks, Navigation links
+
+Files in This Folder:
+  Practical_4.html, resources.html, aim.txt
+
+Result / Summary:
+  The course page displayed a nested syllabus list, a requirements list and a weekly schedule table, with navigation links to a separate resources page.

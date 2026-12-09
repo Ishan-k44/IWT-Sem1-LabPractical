@@ -1,0 +1,27 @@
+PRACTICAL 5
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Ishanpreet Kaur
+Roll No.    : 2610990653
+Email       : ishanpreet0653.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Aman Thakur, Professor, CSE, Chitkara University, Punjab
+
+Title:
+  College Event Webpage with Images, Audio and Video
+
+Aim / Objective:
+  Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+Learning Outcomes:
+  1. Insert images with alt text, width and height, and captions using figure and figcaption.
+  2. Embed audio and video with controls, poster, source and track elements.
+
+Technologies / Tags / Concepts Used:
+  HTML5 img, figure, figcaption, audio, video, source, track, Attributes (controls, preload, poster, alt, width, height)
+
+Files in This Folder:
+  Practical_5.html, aim.txt
+
+Result / Summary:
+  The TechFest event page displayed a captioned banner image, an audio player and a video player with controls and captions.

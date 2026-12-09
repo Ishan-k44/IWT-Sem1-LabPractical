@@ -1,0 +1,6 @@
+Title: CampusConnect
+Technologies: HTML5, CSS3, Bootstrap 5.3
+Features: responsive navbar, course cards, validated contact form, optimized image
+Note: the contact form is a front-end demo and does not store messages.
+Testing: check mobile, tablet and desktop widths, then validate HTML and CSS.
+Deployment: follow the steps in Lab_45-48_GitHub_Pages/deployment_steps.txt

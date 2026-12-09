@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CampusConnect - Student Website</title>
+<meta name="description" content="CampusConnect student website with courses and contact form.">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+.card:hover{background-color:lightyellow}
+</style>
+<style>
+body{background-color:#eef2ff}
+h1,h2{color:#4f46e5}
+.card{border-color:#c7d2fe}
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-md navbar-dark bg-dark">
+<div class="container">
+<a class="navbar-brand" href="#">CampusConnect</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="menu"><ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul></div>
+</div>
+</nav>
+<main class="container py-4">
+<header class="text-center mb-4">
+<h1>CampusConnect</h1>
+<p class="lead">Courses, events and support in one place.</p>
+<img src="data:image/webp;base64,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" class="img-fluid rounded" alt="CampusConnect banner" width="960" height="360">
+</header>
+<div class="row g-3" id="courses">
+<div class="col-md-4"><div class="card h-100"><div class="card-body"><h2 class="h5 card-title">Web Technologies</h2><p class="card-text">HTML, CSS and Bootstrap.</p></div></div></div>
+<div class="col-md-4"><div class="card h-100"><div class="card-body"><h2 class="h5 card-title">Programming</h2><p class="card-text">Problem solving.</p></div></div></div>
+<div class="col-md-4"><div class="card h-100"><div class="card-body"><h2 class="h5 card-title">Mathematics</h2><p class="card-text">Core concepts.</p></div></div></div>
+</div>
+<form class="mt-4" id="contact" action="#">
+<h2 class="h4">Contact</h2>
+<label class="form-label" for="email">Email</label><input class="form-control" id="email" type="email" required>
+<label class="form-label mt-2" for="msg">Message</label><textarea class="form-control" id="msg" required></textarea>
+<button class="btn btn-primary mt-3" type="submit">Send</button>
+</form>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

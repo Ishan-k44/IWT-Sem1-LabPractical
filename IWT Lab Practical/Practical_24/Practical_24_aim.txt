@@ -1,0 +1,27 @@
+PRACTICAL 24
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Ishanpreet Kaur
+Roll No.    : 2610990653
+Email       : ishanpreet0653.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Aman Thakur, Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Mini Project: Responsive Website Using HTML5, CSS3 and Bootstrap
+
+Aim / Objective:
+  Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+Learning Outcomes:
+  1. Combine HTML5 structure, CSS3 styling and Bootstrap components to build a complete responsive website.
+  2. Test the website on different screen sizes, optimize it and deploy it on GitHub Pages.
+
+Technologies / Tags / Concepts Used:
+  HTML5, CSS3, Bootstrap 5 (navbar, cards, grid, forms), Responsive images (img-fluid), Meta description, Testing, Deployment
+
+Files in This Folder:
+  Practical_24.html, project_notes.txt, aim.txt
+
+Result / Summary:
+  The CampusConnect website displayed a header banner, a responsive navbar, three course cards and a validated contact form, and worked on mobile, tablet and desktop screens.

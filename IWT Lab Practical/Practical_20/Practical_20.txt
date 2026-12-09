@@ -1,0 +1,12 @@
+1. lang attribute and charset/viewport meta tags were missing.
+2. Stylesheet link pointed to styles.css instead of style.css.
+3. h1 was closed with </h2>.
+4. Link abot.html was wrong, and about.html was created.
+5. Image file and alt text were missing.
+6. p was not closed before div, and div was never closed.
+7. Missing semicolon after color: maroon.
+8. justify-content: middle is invalid (use center).
+9. Missing closing brace in .box.
+10. box-sizing added so padding does not cause overflow.
+
+Validate at https://validator.w3.org and https://jigsaw.w3.org/css-validator

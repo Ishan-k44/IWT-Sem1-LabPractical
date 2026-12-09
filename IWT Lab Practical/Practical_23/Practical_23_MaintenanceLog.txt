@@ -1,0 +1,16 @@
+CHANGES
+- Added Latest Updates section
+- Updated navigation links
+- Added visible focus style
+
+CHECKLIST (fill after checking the live site)
+[ ] No broken links
+[ ] HTML validated
+[ ] CSS validated
+[ ] Keyboard navigation works
+[ ] Mobile, tablet and desktop layouts work
+
+To publish changes:
+   git add .
+   git commit -m "Maintenance update"
+   git push

@@ -1,0 +1,27 @@
+PRACTICAL 22
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Ishanpreet Kaur
+Roll No.    : 2610990653
+Email       : ishanpreet0653.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Aman Thakur, Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Deploying a Static Website on GitHub Pages
+
+Aim / Objective:
+  Deploy a tested and optimized static website on GitHub Pages. Create and configure the repository, upload the required website files.
+
+Learning Outcomes:
+  1. Create a GitHub repository and upload the website files using git init, add, commit, branch and push.
+  2. Enable GitHub Pages from the main branch and open the live site.
+
+Technologies / Tags / Concepts Used:
+  Git, GitHub, Repository, GitHub Pages, Static website hosting, git commands
+
+Files in This Folder:
+  Practical_22.html, about.html, deployment_steps.txt, aim.txt
+
+Result / Summary:
+  The two-page static website was prepared for deployment, and the steps to publish it on GitHub Pages are recorded in the deployment steps file.

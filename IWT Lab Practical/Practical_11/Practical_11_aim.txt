@@ -1,0 +1,27 @@
+PRACTICAL 11
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Ishanpreet Kaur
+Roll No.    : 2610990653
+Email       : ishanpreet0653.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Aman Thakur, Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Inline, Internal and External CSS
+
+Aim / Objective:
+  Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Learning Outcomes:
+  1. Apply styles using the style attribute (inline), a style element (internal) and a linked .css file (external).
+  2. Use selectors, colour values, units (px, em, rem, %, vw) and text properties such as font-family and text-transform.
+
+Technologies / Tags / Concepts Used:
+  Inline CSS, Internal CSS, External CSS, Selectors, Colours (name, hex, rgb, hsl), Units, Typography, Text styling
+
+Files in This Folder:
+  Practical_11.html, aim.txt
+
+Result / Summary:
+  The page displayed a heading styled inline, paragraphs styled by internal and external rules, and a list styled with uppercase text and a bold underlined first item.

@@ -1,0 +1,27 @@
+PRACTICAL 10
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Ishanpreet Kaur
+Roll No.    : 2610990653
+Email       : ishanpreet0653.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Aman Thakur, Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Accessible Student Portal Webpage
+
+Aim / Objective:
+  Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+Learning Outcomes:
+  1. Add alt text for images, labels linked to form controls and aria-label on navigation.
+  2. Provide keyboard-friendly navigation with a skip link and a logical heading order.
+
+Technologies / Tags / Concepts Used:
+  Web accessibility, Semantic HTML, alt attribute, label and for, aria-label, Skip link, Keyboard navigation
+
+Files in This Folder:
+  Practical_10.html, thankyou.html, aim.txt
+
+Result / Summary:
+  The improved portal displayed a banner image with alt text, labelled form fields and a skip link, and could be used completely with the keyboard.

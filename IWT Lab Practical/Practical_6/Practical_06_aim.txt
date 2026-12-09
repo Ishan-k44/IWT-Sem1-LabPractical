@@ -1,0 +1,27 @@
+PRACTICAL 6
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Ishanpreet Kaur
+Roll No.    : 2610990653
+Email       : ishanpreet0653.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Aman Thakur, Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Student Registration Form Using HTML5
+
+Aim / Objective:
+  A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+Learning Outcomes:
+  1. Build a form using text, email, password, tel and number inputs.
+  2. Use radio buttons, checkboxes, a dropdown list, a text area, labels, fieldset and submit/reset buttons.
+
+Technologies / Tags / Concepts Used:
+  HTML5 form, input types (text, email, password, tel, number, radio, checkbox), select/option, textarea, label, fieldset, legend, buttons
+
+Files in This Folder:
+  Practical_6.html, aim.txt
+
+Result / Summary:
+  The registration form displayed name, email, password, phone and age fields, gender radio buttons, interest checkboxes, a course dropdown, an address box and Register and Clear buttons.

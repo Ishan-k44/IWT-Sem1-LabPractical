@@ -1,0 +1,27 @@
+PRACTICAL 15
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Ishanpreet Kaur
+Roll No.    : 2610990653
+Email       : ishanpreet0653.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Aman Thakur, Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Responsive News Portal Using Viewport Units and Media Queries
+
+Aim / Objective:
+  A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+Learning Outcomes:
+  1. Use the viewport meta tag, viewport units (vh, vw) and relative units (rem, em, %).
+  2. Apply min-width breakpoints with media queries for mobile, tablet and desktop layouts.
+
+Technologies / Tags / Concepts Used:
+  Responsive design, Viewport meta tag, Viewport units (vh, vw), Relative units (rem, em, %), Breakpoints, Media queries
+
+Files in This Folder:
+  Practical_15.html, aim.txt
+
+Result / Summary:
+  The news page displayed one column on mobile, two columns on tablets and three columns on desktops.

@@ -1,0 +1,27 @@
+PRACTICAL 20
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Ishanpreet Kaur
+Roll No.    : 2610990653
+Email       : ishanpreet0653.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Aman Thakur, Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Debugging and Validating HTML and CSS
+
+Aim / Objective:
+  A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+Learning Outcomes:
+  1. Identify errors such as wrong closing tags, wrong file names, unclosed elements and invalid CSS using Browser Developer Tools.
+  2. Correct the code and validate it using the W3C HTML and CSS validators.
+
+Technologies / Tags / Concepts Used:
+  Browser Developer Tools (Elements, Console, Network), HTML and CSS errors, W3C HTML Validator, W3C CSS Validator, Debugging
+
+Files in This Folder:
+  Practical_20_faulty.html, faulty_style.css, Practical_20.html, about.html, errors_fixed.txt, aim.txt
+
+Result / Summary:
+  The faulty page showed broken styling and a missing image and link; after correction, the page displayed correctly with working navigation and a list of the errors corrected.

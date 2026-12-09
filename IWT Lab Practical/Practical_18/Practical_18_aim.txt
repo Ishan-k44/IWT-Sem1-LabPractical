@@ -1,0 +1,27 @@
+PRACTICAL 18
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Ishanpreet Kaur
+Roll No.    : 2610990653
+Email       : ishanpreet0653.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Aman Thakur, Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Web Page Layout Using Bootstrap Grid System and Utility Classes
+
+Aim / Objective:
+  Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+Learning Outcomes:
+  1. Create a responsive layout using container, row and col-* classes with breakpoints.
+  2. Style elements using Bootstrap utility classes such as p-4, mt-2, bg-light, text-center and d-flex.
+
+Technologies / Tags / Concepts Used:
+  Bootstrap 5 (CDN), Grid system (container, row, col-12, col-md-4), Utility classes (spacing, background, text, flex), Badge
+
+Files in This Folder:
+  Practical_18.html, aim.txt
+
+Result / Summary:
+  The page displayed three equal columns that stacked on small screens, a main content and sidebar row, and a utility bar with a badge.

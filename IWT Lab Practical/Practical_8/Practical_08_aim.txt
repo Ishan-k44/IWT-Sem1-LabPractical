@@ -1,0 +1,27 @@
+PRACTICAL 8
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Ishanpreet Kaur
+Roll No.    : 2610990653
+Email       : ishanpreet0653.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Aman Thakur, Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Online Course Webpage with Meta Tags, Favicon and Basic SEO
+
+Aim / Objective:
+  Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+Learning Outcomes:
+  1. Add charset, viewport, description, keywords, author and robots meta tags.
+  2. Set a descriptive page title and favicon, and use semantic elements with proper heading order for SEO.
+
+Technologies / Tags / Concepts Used:
+  Meta tags, Page title, Favicon (link rel=icon), Semantic elements, Heading hierarchy, Basic SEO
+
+Files in This Folder:
+  Practical_8.html, aim.txt
+
+Result / Summary:
+  The course page showed an overview and three module articles with a proper title and favicon, and included the meta tags needed for search engines.

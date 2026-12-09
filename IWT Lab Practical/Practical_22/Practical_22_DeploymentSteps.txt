@@ -1,0 +1,11 @@
+1. Sign in to github.com and create a public repository named my-website.
+2. In this folder run:
+   git init
+   git add .
+   git commit -m "Initial website"
+   git branch -M main
+   git remote add origin https://github.com/YOUR_USERNAME/my-website.git
+   git push -u origin main
+3. Open repository Settings, then Pages.
+4. Source: Deploy from a branch. Branch: main, folder: / (root). Save.
+5. Wait a few minutes and open https://YOUR_USERNAME.github.io/my-website/

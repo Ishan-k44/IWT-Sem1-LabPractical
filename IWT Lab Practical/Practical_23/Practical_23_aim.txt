@@ -1,0 +1,27 @@
+PRACTICAL 23
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Ishanpreet Kaur
+Roll No.    : 2610990653
+Email       : ishanpreet0653.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Aman Thakur, Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Website Maintenance and Updates
+
+Aim / Objective:
+  Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+Learning Outcomes:
+  1. Update webpage content and correct broken links.
+  2. Validate the HTML and CSS, and verify accessibility and responsive behaviour on different screen sizes.
+
+Technologies / Tags / Concepts Used:
+  Website maintenance, Broken link checking, HTML and CSS validation, Accessibility, Responsive testing, git commit and push
+
+Files in This Folder:
+  Practical_23.html, maintenance_log.txt, aim.txt
+
+Result / Summary:
+  The updated site displayed a new Latest Updates section, updated navigation and a visible keyboard focus style, and the maintenance log records the changes and checks.

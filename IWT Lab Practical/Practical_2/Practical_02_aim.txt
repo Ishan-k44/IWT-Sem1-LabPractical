@@ -1,0 +1,27 @@
+PRACTICAL 2
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Ishanpreet Kaur
+Roll No.    : 2610990653
+Email       : ishanpreet0653.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Aman Thakur, Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Personal Profile Page Using HTML5
+
+Aim / Objective:
+  Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Learning Outcomes:
+  1. Write a valid HTML5 document using DOCTYPE, html, head, meta, title and body.
+  2. Apply headings, paragraphs, text formatting tags, comments and hyperlinks (web link and mailto link).
+
+Technologies / Tags / Concepts Used:
+  HTML5 document structure, Headings (h1-h3), Paragraphs, Text formatting (b, i, strong, em, u, mark, sub, sup, del, ins), HTML comments, Anchor tag (a)
+
+Files in This Folder:
+  Practical_2.html, aim.txt
+
+Result / Summary:
+  The personal profile page displayed a header, an About Me section with formatted text, a links section with a web link and an email link, and a footer.

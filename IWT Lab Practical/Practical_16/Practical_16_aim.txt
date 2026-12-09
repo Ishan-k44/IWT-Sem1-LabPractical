@@ -1,0 +1,27 @@
+PRACTICAL 16
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Ishanpreet Kaur
+Roll No.    : 2610990653
+Email       : ishanpreet0653.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Aman Thakur, Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Pseudo-classes and Pseudo-elements
+
+Aim / Objective:
+  Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+Learning Outcomes:
+  1. Style link and element states using :hover, :focus, :active, :link, :visited and :nth-child().
+  2. Insert decorative content using ::before, ::after and ::first-letter without changing the HTML.
+
+Technologies / Tags / Concepts Used:
+  Pseudo-classes (:hover, :focus, :active, :link, :visited, :nth-child), Pseudo-elements (::before, ::after, ::first-letter), content property
+
+Files in This Folder:
+  Practical_16.html, aim.txt
+
+Result / Summary:
+  The page displayed a star after the heading, tick marks before list items, striped and hover-highlighted rows, a quote with decorative marks and an input with a focus border.

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Web Technologies Course | HTML5, CSS3, Bootstrap</title>
+<style>
+body{font-family:'Segoe UI',Arial,sans-serif;background-color:#f3f6fb;color:#2b2b3a;margin:0;line-height:1.6}
+header{background:linear-gradient(90deg,#4f46e5,#9333ea);color:#fff;text-align:center;padding:22px 10px}
+header h1{margin:0;color:#fff}
+header p{margin:4px 0 0}
+nav{background-color:#1e1b4b;text-align:center;padding:10px}
+nav a{color:#fde68a;text-decoration:none;margin:0 12px;font-weight:bold}
+nav a:hover{color:#fff;text-decoration:underline}
+main{max-width:900px;margin:20px auto;background-color:#fff;padding:20px 30px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.15)}
+h1{color:#4f46e5}
+h2{color:#4f46e5;border-bottom:2px solid #c7d2fe;padding-bottom:4px}
+h3{color:#9333ea}
+a{color:#2563eb}
+table{border-collapse:collapse;width:100%}
+th{background-color:#4f46e5;color:#fff}
+th,td{border:1px solid #c7d2fe;padding:8px;text-align:left}
+tr:nth-child(even) td{background-color:#eef2ff}
+caption{font-weight:bold;color:#9333ea;padding:6px}
+article{background-color:#eef2ff;border-left:5px solid #4f46e5;padding:6px 14px;margin:10px 0;border-radius:6px}
+aside{background-color:#fef3c7;border-left:5px solid #f59e0b;padding:6px 14px;border-radius:6px}
+footer{background-color:#1e1b4b;color:#fff;text-align:center;padding:12px}
+img,video{max-width:100%;height:auto;border-radius:8px}
+audio{width:100%}
+label{display:block;margin-top:10px;font-weight:bold}
+fieldset label{display:inline-block;font-weight:normal;margin:4px 14px 4px 0}
+input:not([type=radio]):not([type=checkbox]),select,textarea{display:block}
+textarea{width:60%;max-width:100%}
+fieldset{border:1px solid #a5b4fc;border-radius:8px;margin-top:12px}
+legend{color:#4f46e5;font-weight:bold}
+input,select,textarea{padding:6px;border:1px solid #a5b4fc;border-radius:5px;margin:4px 0}
+input[type=radio],input[type=checkbox]{margin-right:4px}
+button{background-color:#4f46e5;color:#fff;border:none;padding:9px 20px;border-radius:6px;cursor:pointer;margin-top:10px}
+button:hover{background-color:#9333ea}
+mark{background-color:#fde047}
+hr{border:none;border-top:2px solid #c7d2fe}
+</style>
+<meta name="description" content="Learn HTML5, CSS3 and Bootstrap in this online web technologies course.">
+<meta name="keywords" content="HTML5, CSS3, Bootstrap, web course">
+<meta name="author" content="Student Name">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAAEIklEQVR4Xu1a204TURTdM1MGhFJAxdahLQFNDQQkcpMqj8ZofPKB8A/+A1+g4QNMfPHNf/BFLJcAGhSMkZBQLhWogAKitdIZc2Z3jieddsLMqCcmZz2VmcOcvWbttc5uUulhPA7/M+T/uXgCQYA3hAK8IRTgDaEAbwgFeEMowBtCAd4QCvCGUIA3Aq4KkGT5wevXZ5qaAGDh6dPnY2MO/37/yZNLt27hgo2ZmWejow6Lu0ZG7jx6BACHmczjGzdOX5W7FjJ0fWN6Gp8eHRx02EZSlOj163SB1tsbqK52WB8bGsK76RcvHJbZ4Y4AAKxNTuJTziUS1aFQpc0i3d3V9fX0rqKqWm+vQ2VRi8Dq3yawbhGQZLmlr69STfGbN/HWzuIifohVboyQpjVEowBgFAr0+aeEawU+r64effyIT2+p3EVxs1xD1yfHx4sErHdsRyyZxItbCws/jo5OWTrCNQG2i6IDA2U3U1S1pb8fALbfvk1PTPw8PgaAi9euBWpqyq6n3Nz2j0cCVOVIT4+iqvaaiGXNWtdTKf3kZHNuDgCUqipk5aBAemLC1ev3SID6WFHVyNWr9i2pAdZSKULDsk3ZLqrXtIZYDAByBwfbb978CwLH2ezeygruVDZMW00Hn+RymVevCAEredEYJaCs1lIpQ9f/BQH2pbbYbFBVWxvp6QGAzdnZQj4PANl373IHBwCk5apqaysRcHsCeDcx62Otrw8kia0pOjgoB8gBv/byJV43dH1zZob0ayBgt8HvI8xa7wpeUoiMBtPTRqEAADUNDecTCXbL1uFh/BMNgFifmsIPNDERwUiksbUVAPZWVmg6u4JHAj8OD3eWlnCnEhtgo3/b28u+f28nELciv8jH6wRB4ZEA20WsDWoaG5s7Ooqv3DDoNrvLy992dwEg3N2t1tXR65SPhwBFeCdAw5ElEE8mJZk8k+2fYheZWURswPgeB75CPr9hmsQDvBPIzM9jyIQ0rV7TcG8alNTBZbrICtNgONzU1oZ5dZLLeajelwI05okNrJcaNx38JZ0+zGRKCvrtY6vv/RvAFwH7aRAMh8+2t5ftnyIrcwoMd3WpwSBJJOpgTwHq1wNsoahAyQRhx4YZppKixMzWRwLH2ewnJq/cwrsHcNjMf/1Kv9zQEZp2S8UuSibrmpubTLk8588fUMAoFDA9yJeb/n5UYGdxEQcHO9jjjJ5oq+4nUBa+FGBPg66RkZCZRfYApTja2vqSTgPAhc7Oy7dvk+uGYc8rV/BLgJ4Gibt3cWMHAnSmkGT5yr17RK6lpe/7+64qLoFfArsfPuARiyMdydb5eYeCaBfheedtAv2TLcSGKQBk5ubwdKsEQoAZMfwEKEISP/bgDL8e4A5BgDeEArwhFOANoQBvCAV4QyjAG0IB3hAK8MYvpyiLkDHEEvoAAAAASUVORK5CYII=" type="image/png">
+</head>
+<body>
+<header><h1>Online Web Technologies Course</h1></header>
+<nav aria-label="Main"><a href="#overview">Overview</a><a href="#modules">Modules</a></nav>
+<main>
+<section id="overview"><h2>Course Overview</h2><p>Build responsive websites from the ground up.</p></section>
+<section id="modules"><h2>Modules</h2>
+<article><h3>HTML5</h3><p>Page structure and semantics.</p></article>
+<article><h3>CSS3</h3><p>Styling and responsive layouts.</p></article>
+<article><h3>Bootstrap</h3><p>Grid and components.</p></article>
+</section>
+</main>
+<footer><p>&copy; 2026 Web Course</p></footer>
+</body>
+</html>

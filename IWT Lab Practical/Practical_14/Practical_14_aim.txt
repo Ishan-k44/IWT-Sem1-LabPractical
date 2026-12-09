@@ -1,0 +1,27 @@
+PRACTICAL 14
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Ishanpreet Kaur
+Roll No.    : 2610990653
+Email       : ishanpreet0653.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Aman Thakur, Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Responsive Food Menu Using CSS Flexbox
+
+Aim / Objective:
+  Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+Learning Outcomes:
+  1. Arrange menu items using display:flex, flex-direction, flex-wrap, justify-content, align-items and gap.
+  2. Size items with the flex shorthand and switch to a single column using a media query.
+
+Technologies / Tags / Concepts Used:
+  CSS Flexbox, flex-direction, flex-wrap, justify-content, align-items, gap, flex, Media query
+
+Files in This Folder:
+  Practical_14.html, aim.txt
+
+Result / Summary:
+  The food menu displayed six item cards in a wrapping row that changed to a single column on small screens.

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration</title>
+<style>
+body{font-family:'Segoe UI',Arial,sans-serif;background-color:#f3f6fb;color:#2b2b3a;margin:0;line-height:1.6}
+header{background:linear-gradient(90deg,#4f46e5,#9333ea);color:#fff;text-align:center;padding:22px 10px}
+header h1{margin:0;color:#fff}
+header p{margin:4px 0 0}
+nav{background-color:#1e1b4b;text-align:center;padding:10px}
+nav a{color:#fde68a;text-decoration:none;margin:0 12px;font-weight:bold}
+nav a:hover{color:#fff;text-decoration:underline}
+main{max-width:900px;margin:20px auto;background-color:#fff;padding:20px 30px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.15)}
+h1{color:#4f46e5}
+h2{color:#4f46e5;border-bottom:2px solid #c7d2fe;padding-bottom:4px}
+h3{color:#9333ea}
+a{color:#2563eb}
+table{border-collapse:collapse;width:100%}
+th{background-color:#4f46e5;color:#fff}
+th,td{border:1px solid #c7d2fe;padding:8px;text-align:left}
+tr:nth-child(even) td{background-color:#eef2ff}
+caption{font-weight:bold;color:#9333ea;padding:6px}
+article{background-color:#eef2ff;border-left:5px solid #4f46e5;padding:6px 14px;margin:10px 0;border-radius:6px}
+aside{background-color:#fef3c7;border-left:5px solid #f59e0b;padding:6px 14px;border-radius:6px}
+footer{background-color:#1e1b4b;color:#fff;text-align:center;padding:12px}
+img,video{max-width:100%;height:auto;border-radius:8px}
+audio{width:100%}
+label{display:block;margin-top:10px;font-weight:bold}
+fieldset label{display:inline-block;font-weight:normal;margin:4px 14px 4px 0}
+input:not([type=radio]):not([type=checkbox]),select,textarea{display:block}
+textarea{width:60%;max-width:100%}
+fieldset{border:1px solid #a5b4fc;border-radius:8px;margin-top:12px}
+legend{color:#4f46e5;font-weight:bold}
+input,select,textarea{padding:6px;border:1px solid #a5b4fc;border-radius:5px;margin:4px 0}
+input[type=radio],input[type=checkbox]{margin-right:4px}
+button{background-color:#4f46e5;color:#fff;border:none;padding:9px 20px;border-radius:6px;cursor:pointer;margin-top:10px}
+button:hover{background-color:#9333ea}
+mark{background-color:#fde047}
+hr{border:none;border-top:2px solid #c7d2fe}
+</style>
+</head>
+<body>
+<header><h1>Student Registration</h1></header>
+<main>
+<form action="#" method="get">
+<label for="name">Full Name</label>
+<input type="text" id="name">
+<label for="email">Email</label>
+<input type="email" id="email">
+<label for="pass">Password</label>
+<input type="password" id="pass">
+<label for="phone">Phone</label>
+<input type="tel" id="phone">
+<label for="age">Age</label>
+<input type="number" id="age">
+<fieldset><legend>Gender</legend>
+<label><input type="radio" name="gender" value="female"> Female</label>
+<label><input type="radio" name="gender" value="male"> Male</label>
+<label><input type="radio" name="gender" value="other"> Other</label>
+</fieldset>
+<fieldset><legend>Interests</legend>
+<label><input type="checkbox" name="interest" value="coding"> Coding</label>
+<label><input type="checkbox" name="interest" value="design"> Design</label>
+</fieldset>
+<label for="course">Course</label>
+<select id="course" name="course"><option value="">Select</option><option value="cse">CSE</option><option value="ece">ECE</option><option value="me">ME</option></select>
+<label for="address">Address</label>
+<textarea id="address" rows="3"></textarea>
+<button type="submit">Register</button>
+<button type="reset">Clear</button>
+</form>
+</main>
+</body>
+</html>

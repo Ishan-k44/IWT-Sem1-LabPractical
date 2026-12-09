@@ -1,0 +1,27 @@
+PRACTICAL 3
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Ishanpreet Kaur
+Roll No.    : 2610990653
+Email       : ishanpreet0653.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Aman Thakur, Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Department Webpage Using Semantic HTML5 Elements
+
+Aim / Objective:
+  Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+Learning Outcomes:
+  1. Structure a webpage using header, nav, main, section, article, aside and footer.
+  2. Use anchor links with ids to move between sections of the same page.
+
+Technologies / Tags / Concepts Used:
+  Semantic HTML5 elements (header, nav, main, section, article, aside, footer), Anchor links, Headings
+
+Files in This Folder:
+  Practical_3.html, aim.txt
+
+Result / Summary:
+  The department page displayed a header, a navigation bar with About, News and Contact links, two news articles, a Quick Facts sidebar and a footer with contact details.

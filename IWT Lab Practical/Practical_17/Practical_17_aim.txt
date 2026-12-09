@@ -1,0 +1,27 @@
+PRACTICAL 17
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Ishanpreet Kaur
+Roll No.    : 2610990653
+Email       : ishanpreet0653.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Aman Thakur, Professor, CSE, Chitkara University, Punjab
+
+Title:
+  CSS Transforms, Transitions and Keyframe Animations
+
+Aim / Objective:
+  Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+Learning Outcomes:
+  1. Apply rotate, scale and skew transforms to cards on hover.
+  2. Create smooth transitions and a continuously spinning logo using @keyframes and the animation property.
+
+Technologies / Tags / Concepts Used:
+  CSS transform (rotate, scale, skew), transition, @keyframes, animation, :hover
+
+Files in This Folder:
+  Practical_17.html, aim.txt
+
+Result / Summary:
+  The page displayed a spinning logo, three cards that rotated, scaled and skewed on hover, and a button that changed colour smoothly on hover.

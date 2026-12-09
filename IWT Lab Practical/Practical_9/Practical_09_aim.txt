@@ -1,0 +1,27 @@
+PRACTICAL 9
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Ishanpreet Kaur
+Roll No.    : 2610990653
+Email       : ishanpreet0653.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Aman Thakur, Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Student Portal Webpage Using Basic UI/UX Principles
+
+Aim / Objective:
+  Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate.
+
+Learning Outcomes:
+  1. Organise a portal with a clear navigation menu and well-structured Dashboard, Courses and Feedback sections.
+  2. Provide user feedback through a feedback form that opens a thank you confirmation page.
+
+Technologies / Tags / Concepts Used:
+  UI/UX principles (consistency, clear navigation, visual hierarchy, feedback), Navigation menu, Sections, Forms, Buttons
+
+Files in This Folder:
+  Practical_9.html, thankyou.html, aim.txt
+
+Result / Summary:
+  The portal displayed a navigation bar, dashboard, course list and a feedback form; submitting the form opened a confirmation page.

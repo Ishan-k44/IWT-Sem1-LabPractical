@@ -1,0 +1,27 @@
+PRACTICAL 12
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Ishanpreet Kaur
+Roll No.    : 2610990653
+Email       : ishanpreet0653.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Aman Thakur, Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Student Profile Page Using CSS Selectors, Specificity and Inheritance
+
+Aim / Objective:
+  Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+Learning Outcomes:
+  1. Use element, class, ID, attribute, child and adjacent sibling selectors.
+  2. Show how specificity (ID over class over element) and inheritance decide the final style.
+
+Technologies / Tags / Concepts Used:
+  CSS selectors (element, class, ID, attribute, child >, adjacent +), Specificity, Inheritance, inherit keyword
+
+Files in This Folder:
+  Practical_12.html, aim.txt
+
+Result / Summary:
+  The profile page displayed paragraphs styled by element, class and ID rules, a purple external link and a bordered box whose text colour was inherited from its parent.

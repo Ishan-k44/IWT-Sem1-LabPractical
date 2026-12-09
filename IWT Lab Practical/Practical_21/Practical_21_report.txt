@@ -1,0 +1,16 @@
+OPTIMIZATIONS APPLIED
+- WebP images with JPG fallback
+- width and height set to prevent layout shift
+- Lazy loading for the gallery image
+- Video preload set to none
+- Minified CSS
+
+TEST RESULTS (fill after testing)
+Browser / Device        Layout OK?   Images OK?   Video OK?   Issues
+Chrome desktop
+Firefox desktop
+Edge desktop
+Mobile 360px
+Tablet 768px
+
+Lighthouse performance score:

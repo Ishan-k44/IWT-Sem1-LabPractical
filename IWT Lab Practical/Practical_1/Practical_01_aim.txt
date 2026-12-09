@@ -1,0 +1,27 @@
+PRACTICAL 1
+========================================================================
+Course      : Introduction to Web Technologies (26CSE0106)
+Student     : Ishanpreet Kaur
+Roll No.    : 2610990653
+Email       : ishanpreet0653.becse@chitkara.edu.in
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Aman Thakur, Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Client-Server Architecture and HTTP Requests and Responses
+
+Aim / Objective:
+  Explain Client-Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+Learning Outcomes:
+  1. Explain how a browser (client) and a web server communicate using HTTP requests and responses.
+  2. Inspect request and response headers, status codes and load timing using the Network tab of Browser Developer Tools.
+
+Technologies / Tags / Concepts Used:
+  Client-Server model, HTTP methods (GET, POST), Status codes (200, 301, 404, 500), Request/Response headers, Browser Developer Tools (Network tab), HTML table
+
+Files in This Folder:
+  Practical_1.html, observation.txt, aim.txt
+
+Result / Summary:
+  The page explained the client-server flow and the parts of an HTTP request and response in a table, and listed the steps to observe a request in the Network tab. The observed values are recorded in the observation sheet.
